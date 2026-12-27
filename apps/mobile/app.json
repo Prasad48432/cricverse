@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "CRICVERSE",
+    "slug": "cricverse",
+    "scheme": "cricverse",
+    "version": "0.1.0",
+    "userInterfaceStyle": "dark",
+    "orientation": "default",
+    "ios": {
+      "bundleIdentifier": "com.cricverse.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.cricverse.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow CRICVERSE to choose a profile photo from your library.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}

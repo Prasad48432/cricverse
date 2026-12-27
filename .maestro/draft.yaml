@@ -1,0 +1,36 @@
+appId: com.cricverse.app
+---
+- launchApp
+- assertVisible: "CRICVERSE"
+- runFlow:
+    when:
+      visible: "Create your account"
+    commands:
+      - tapOn: "Display name"
+      - inputText: "Device QA"
+      - tapOn: "Email address"
+      - inputText: ${"device_" + Date.now() + "@example.test"}
+      - tapOn: "Password"
+      - inputText: "Device-QA-local-only"
+      - hideKeyboard
+      - tapOn: "Create account"
+- tapOn: "Settings"
+- tapOn: "Reduced motion"
+- tapOn: "Close"
+- scrollUntilVisible:
+    element: "Play"
+    direction: DOWN
+- tapOn: "Play"
+- assertVisible: "Choose a format"
+- assertVisible: "TEST"
+- assertVisible: "ODI"
+- assertVisible: "T20"
+- assertVisible: "IPL"
+- tapOn: "IPL"
+- tapOn: "Start draft"
+- assertVisible: "Draft Arena"
+- scrollUntilVisible:
+    element: "Spin historical pool"
+    direction: DOWN
+- tapOn: "Spin historical pool"
+- assertVisible: "Select players"

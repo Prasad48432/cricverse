@@ -1,0 +1,50 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: cricverse
+      POSTGRES_USER: cricverse
+      POSTGRES_PASSWORD: local-dev-only
+    ports:
+      - "127.0.0.1:54322:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./supabase/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U cricverse -d cricverse"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      DATABASE_URL: postgresql://cricverse:local-dev-only@db:5432/cricverse
+      CRICVERSE_CATALOG: /data/ipl.json
+      CRICVERSE_CATALOG_DIR: /data
+      CRICVERSE_DRAFT_STATE: /data/drafts.sqlite
+      CRICVERSE_DEV_POWER_GRANTS: "${CRICVERSE_DEV_POWER_GRANTS:-0}"
+      CRICVERSE_REVENUECAT_AUTH: "${CRICVERSE_REVENUECAT_AUTH:-}"
+      CRICVERSE_REVENUECAT_APPS: "${CRICVERSE_REVENUECAT_APPS:-}"
+      CRICVERSE_REVENUECAT_ENVIRONMENT: "${CRICVERSE_REVENUECAT_ENVIRONMENT:-PRODUCTION}"
+      CRICVERSE_ADMOB_ANDROID_HOME: "${CRICVERSE_ADMOB_ANDROID_HOME:-}"
+      CRICVERSE_ADMOB_ANDROID_POST_MATCH: "${CRICVERSE_ADMOB_ANDROID_POST_MATCH:-}"
+      CRICVERSE_ADMOB_IOS_HOME: "${CRICVERSE_ADMOB_IOS_HOME:-}"
+      CRICVERSE_ADMOB_IOS_POST_MATCH: "${CRICVERSE_ADMOB_IOS_POST_MATCH:-}"
+      CRICVERSE_WEB_ORIGINS: "${CRICVERSE_WEB_ORIGINS:-http://localhost:8081,http://127.0.0.1:8081}"
+    ports:
+      - "${CRICVERSE_BIND:-127.0.0.1}:8000:8000"
+    volumes:
+      - ./data:/data
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  pgdata:

@@ -1,0 +1,28 @@
+{
+  "name": "cricverse",
+  "private": true,
+  "workspaces": [
+    "apps/mobile"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "powershell.exe -NoProfile -File scripts/dev.ps1",
+    "dev:status": "powershell.exe -NoProfile -File scripts/dev.ps1 status",
+    "dev:stop": "powershell.exe -NoProfile -File scripts/dev.ps1 stop",
+    "start": "npm run start -w @cricverse/mobile",
+    "web": "npm run web -w @cricverse/mobile",
+    "export:web": "npm run export:web -w @cricverse/mobile",
+    "typecheck": "tsc --noEmit -p apps/mobile/tsconfig.json",
+    "test:web": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^24.19.4",
+    "@types/react": "~19.3.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "typescript": "~6.0.3"
+  }
+}

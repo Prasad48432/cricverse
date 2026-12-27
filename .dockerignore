@@ -1,0 +1,10 @@
+*
+!apps/
+!apps/api/
+!apps/api/Dockerfile
+!apps/api/pyproject.toml
+!apps/api/requirements.lock
+!apps/api/src/
+!apps/api/src/**
+**/__pycache__
+**/*.egg-info

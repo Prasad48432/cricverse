@@ -1,0 +1,41 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="172" height="90" viewBox="0 0 172 90">
+  <defs>
+    <linearGradient id="t20-kit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#77F0DE"/><stop offset=".44" stop-color="#15A79F"/><stop offset="1" stop-color="#0C4D61"/></linearGradient>
+    <linearGradient id="t20-metal"><stop stop-color="#0A5962"/><stop offset=".65" stop-color="#64D7CC"/><stop offset="1" stop-color="#A2F8EE"/></linearGradient>
+    <linearGradient id="t20-trail"><stop stop-color="#53FFE8" stop-opacity="0"/><stop offset="1" stop-color="#7BFFF4"/></linearGradient>
+    <linearGradient id="t20-wood" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#A6A892"/><stop offset=".53" stop-color="#F3E5B6"/><stop offset="1" stop-color="#BFCAC2"/></linearGradient>
+  </defs>
+  <path d="M70 69q59-14 102-14m-88 20q50-13 88-13m-53-5 5 10m12-13 5 10m12-13 6 11" fill="none" stroke="#52BBAF" stroke-width=".75" opacity=".42"/>
+  <path d="M148 17l-15 58m18-56-48 54 62-27-6-28z" fill="#78ECF8" opacity=".11"/>
+  <path d="M148 17l-15 58m13-62 17 4-2 7-17-4z" fill="none" stroke="#7BE4ED" stroke-width=".85" opacity=".72"/>
+  <path d="M148 16l2 .5m2 .5 2 .5m2 .5 2 .5m2 .5 2 .5m-15 .5 2 .5m2 .5 2 .5m2 .5 2 .5m2 .5 2 .5" stroke="#D3FFFF" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M42 67C54 44 97 12 156 5M48 75C73 45 89 32 124 18M118 36c13-9 24-14 41-18" fill="none" stroke="url(#t20-trail)" stroke-width="1.2" opacity=".68"/>
+  <path d="M62 43l9-7m-1 35 6-5m59-36 11-2m-5 15 7-3m-88 9 2-1m83 7 3-1" stroke="#88FFED" stroke-width="1" stroke-linecap="round" opacity=".74"/>
+  <ellipse cx="104" cy="85" rx="45" ry="3" fill="#061F2C" opacity=".8"/>
+  <!-- Twisted hips and rear pad -->
+  <path d="M98 49q14-5 23 5l6 7-5 14-9-3 3-9-17-4z" fill="#176172" stroke="#103B4F" stroke-width="1"/>
+  <path d="M115 67q6-5 11 0l-2 11-9 1-3-7z" fill="url(#t20-metal)"/>
+  <path d="M116 69l-1 7m4-8-1 9m5-9-2 9" fill="none" stroke="#063B53" stroke-width=".9"/>
+  <path d="M116 76l8-1 3 6-2 2-11-1-2-2z" fill="#C5E4E5" stroke="#386570" stroke-width=".8"/>
+  <!-- Weight-bearing leg -->
+  <path d="M91 46l17 4c2 6-3 11-13 16l-6 13-9-3 4-15z" fill="url(#t20-kit)" stroke="#15586A" stroke-width=".8"/>
+  <path d="M84 61q8-2 12 5l-7 14-10-2 1-10z" fill="url(#t20-metal)"/>
+  <path d="M82 65q6 0 11 4m-9-1-3 8m7-8-4 9m7-7-4 8" stroke="#216475" stroke-width=".85" fill="none"/>
+  <path d="M79 76l9 2-1 5-7 2H68q-3-1-1-4l8-2z" fill="#D6F2F1" stroke="#457A83" stroke-width=".8"/>
+  <path d="M72 81l9 1m-13 2h13" stroke="#488994" stroke-width="1"/>
+  <!-- Jersey twists up beneath the raised arms -->
+  <path d="M105 20c-4-1-10 2-13 8l-5 9c-1 6 1 11 4 15 8 3 15 2 23-2l-3-13 5-8-6-7z" fill="url(#t20-kit)" stroke="#155664" stroke-width=".85"/>
+  <path d="M107 24q-9 4-13 13l-2 11m6-18q1 7 9 13m-8 7 10-1" fill="none" stroke="#84EDDD" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M98 27l-5 9 2 3 6-8zm12 8-7 6 1 3 8-5z" fill="#A2FFDF" opacity=".6"/>
+  <path d="M87 18q3-5 8-4l5 4 1 5-4 5-5 1-3-4-4-3z" fill="#B98460" stroke="#584B46" stroke-width=".75"/>
+  <path d="M84 20q-1-7 6-12 8-5 13 1l2 5-5 4-5-3-7 5z" fill="#073E4F"/>
+  <path d="M86 16q4-8 13-7m-9 9-7 3 3 6 9 2 5-6m-14-1 11-3m-9 6 8-2" stroke="#8DCFCB" stroke-width=".8" fill="none"/>
+  <path d="M107 27q1-8 7-12l10-4 2 5-8 6-5 10z" fill="#C7966B"/>
+  <path d="M108 26l5-3 4 5-6 8-6-4z" fill="url(#t20-kit)"/>
+  <path d="M98 33l6 5q8-5 13-15l-1-8-6 1-1 8z" fill="#A97157" stroke="#786554" stroke-width=".6"/>
+  <path d="M117 14l10-6 18-7q3-1 5 2l1 3-2 2-19 6-9 4z" fill="url(#t20-wood)" stroke="#77978E" stroke-width=".75"/>
+  <path d="M129 11l18-7m-16 8 18-6" fill="none" stroke="#FFEDC3" stroke-width=".8"/>
+  <path d="M119 10q5-2 7 2l-1 4-6 2-3-2-1 4-5 1-3-4 2-4 6 1z" fill="#D4F1E9" stroke="#467B80" stroke-width=".8"/>
+  <path d="M120 12l3 3m-13 0 4 2m4-3-1 3" stroke="#6F9E99" stroke-width=".8"/>
+  <circle cx="158" cy="8" r="2" fill="#CAFDF2"/>
+</svg>

@@ -1,0 +1,40 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="172" height="90" viewBox="0 0 172 90">
+  <defs>
+    <linearGradient id="test-white" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#FFFAE3"/><stop offset=".55" stop-color="#DDDDC6"/><stop offset="1" stop-color="#82928A"/></linearGradient>
+    <linearGradient id="test-pad" x2="1" y2=".7" gradientUnits="objectBoundingBox"><stop stop-color="#FEF2D1"/><stop offset="1" stop-color="#A8B5A2"/></linearGradient>
+    <linearGradient id="test-wood"><stop stop-color="#AC7849"/><stop offset=".42" stop-color="#F3D5A1"/><stop offset="1" stop-color="#BB9362"/></linearGradient>
+  </defs>
+  <path d="M130 53V39l8-5h16l8 5v13m-33-12h34m-25 1v10m8-10v10m8-10v10M152 32v-8l8 2-8 2" fill="none" stroke="#B6BB94" stroke-width=".8" opacity=".42"/>
+  <path d="M51 79l105-5m-88 12 92-4M135 74l4 15" fill="none" stroke="#E1DABA" opacity=".35"/>
+  <path d="M142 62v17m3-17v17m3-17v17m-7-17h8m-7 1h6" fill="none" stroke="#DABF84" stroke-linecap="round" stroke-width="1.15"/>
+  <ellipse cx="106" cy="84" rx="43" ry="3.7" fill="#142D29" opacity=".66"/>
+  <!-- Back leg, shoe, and shadowed pad -->
+  <path d="M116 46c7 3 10 10 11 15l3 13-7 3-8-13-15-8 4-10z" fill="#AEB7A5" stroke="#536B5C" stroke-width=".8"/>
+  <path d="M120 59c3-2 7-1 8 2l6 17-8 2-7-15q-2-4 1-6z" fill="url(#test-pad)"/>
+  <path d="M121 64l7 14m-4-16 7 15m-10-9 9-2" stroke="#798D7D" stroke-width=".9" fill="none"/>
+  <path d="M126 77l8-1 5 3c2 2 0 3-2 3h-14l-1-2z" fill="#E0DABF" stroke="#667C6E" stroke-width=".7"/>
+  <!-- Bent front knee and batting pad -->
+  <path d="M103 48c6-1 11 1 12 5-6 7-14 10-22 11l-2 13-10-2-1-14c0-6 5-8 12-10z" fill="url(#test-white)" stroke="#718378" stroke-width=".75"/>
+  <path d="M80 61q5-6 13-3c3 2 3 5 2 9l-5 13-10-1-1-13z" fill="url(#test-pad)"/>
+  <path d="M80 65q6 2 14 0m-12-3-1 13m5-13-2 16m6-16-3 15m-7-5 12 1" stroke="#839486" stroke-width=".85" fill="none"/>
+  <path d="M81 77q4 2 10 1l2 3-2 3H73q-3-2 0-4z" fill="#F3EACC" stroke="#7D8D77" stroke-width=".75"/>
+  <path d="M77 81h12m-12 3v1m9-1v1" stroke="#678170" stroke-width=".8"/>
+  <!-- Shirt, collar, and forward forearm -->
+  <path d="M85 28c6-6 14-9 22-4 5 4 6 12 10 23 0 4-12 8-20 5l-8-11-8 8-7-4z" fill="url(#test-white)" stroke="#6B8072" stroke-width=".8"/>
+  <path d="M85 29l8-5 3 4-7 8-2-2-4 4z" fill="#BCC6B0"/>
+  <path d="M92 25l5 3-5 4-3-2m9 8 12 4m-7 3 10 1" fill="none" stroke="#F9F4DD" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M86 34c-3 1-7 5-9 8l-10 5 4 6 12-5q6-3 10-10z" fill="#B88260"/>
+  <path d="M94 30q-5-3-10 2l-4 5 8 6 7-7z" fill="url(#test-white)"/>
+  <path d="M81 38l7 5m-10 1-7 5" stroke="#F8E8C8" stroke-width="1" fill="none"/>
+  <!-- Cap, turned face, glove and grounded bat -->
+  <path d="M91 18q-6-4-13 0l-2 4-4 4 4 1 1 4 5 2 6-4 5-5z" fill="#CD9C72" stroke="#63463A" stroke-width=".65"/>
+  <path d="M75 20q0-9 10-10 10 0 11 8l-3 5-6-3-11 3-6-1z" fill="#254A39"/>
+  <path d="M77 17q4-6 12-4m-15 9 10-2" stroke="#809985" stroke-width="1" fill="none"/>
+  <path d="M77 25h3m-2 5 5 1m5-9-3 4" fill="none" stroke="#66483A" stroke-width=".8"/>
+  <path d="M72 48l-8 14-6 18q0 2 4 3l4-1 6-18 2-15z" fill="url(#test-wood)" stroke="#8F6948" stroke-width=".65"/>
+  <path d="M68 64l-7 16m9-22 3-8" stroke="#F6DFC0" stroke-width=".9"/>
+  <path d="M70 45q5-2 8 2l-2 6-5 3-5-4q0-3 4-7z" fill="#ECE8D3" stroke="#758B7D" stroke-width=".8"/>
+  <path d="M68 49l5 3m-3-5 5 3" stroke="#8EA08E" stroke-width=".8"/>
+  <circle cx="53" cy="78" r="3" fill="#A34840"/>
+  <path d="M51 76q2 0 3 3m-3-3 1-.7" stroke="#F3B1A0" stroke-width=".65" fill="none"/>
+</svg>
